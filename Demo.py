@@ -1,3 +1,3 @@
 print("Hello World")
 
-print("Welcome to the world of python")
+# print("Welcome to the world of python")
